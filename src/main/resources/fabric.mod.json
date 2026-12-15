@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "scenarioworld",
+  "version": "${version}",
+  "name": "Scenario World",
+  "description": "세계가 시나리오에 지배당한다. 시나리오를 클리어하고, 성좌의 후원을 받고, 코인으로 강해지세요.",
+  "authors": ["도리파파"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/scenarioworld/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.doripapa.scenarioworld.ScenarioWorld"],
+    "client": ["com.doripapa.scenarioworld.client.ScenarioWorldClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
